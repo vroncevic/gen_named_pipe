@@ -2,16 +2,13 @@ name: gen_named_pipe_python_checker
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_named_pipe/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_named_pipe/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 
