@@ -32,4 +32,4 @@ class TestGenNamedPipeBundleFactory(unittest.TestCase):
             GenNamedPipeBundleFactory.create_bundle(options)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenNamedPipeBundleFactory.get_version(), '1.2.0')
+        self.assertEqual(GenNamedPipeBundleFactory.get_version(), '1.2.1')
